@@ -1,0 +1,32 @@
+
+
+    .apply{
+    color: rgb(0, 0, 0);
+    background-color:palegreen;
+    border: none;
+   
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 15px;
+}
+#id-button{
+    color: rgb(0, 0, 0);
+     font-family: "Ole", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.added{
+ background-color: palegreen;
+ color:black;
+ border: none;
+ border-radius: 15px;
+
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 15px;
+}

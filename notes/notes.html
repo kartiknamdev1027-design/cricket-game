@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>JSON</title>
+    <link rel="stylesheet" href="notes.css">
+</head>
+<body>
+<script>
+
+    let product = {
+        name: 'T-shirt',
+        price: 738,
+        rating: {
+            stars: 4.5,
+            noOfReveiw: 456,
+        },
+    };
+localStorage.setItem('product', JSON.stringify(product));
+console.log(localStorage.getItem('product'));
+
+</script>
+</body>
+</html>
